@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:28:18+00:00",
+  "updated_at": "2026-12-01T16:02:26+00:00",
   "coverage": {
     "target": {
       "status": "0 announced promotions; 0 dated product offers; not exhaustive",
@@ -7,7 +7,7 @@
       "issues": []
     },
     "kohls": {
-      "status": "1 announced promotions; 0 dated product offers; not exhaustive",
+      "status": "0 announced promotions; 0 dated product offers; not exhaustive",
       "pages_checked": 0,
       "issues": []
     },
@@ -18,25 +18,6 @@
     }
   },
   "deals": [
-    {
-      "retailer": "kohls",
-      "title": "Cyber Deals event",
-      "category": "Storewide event",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-30",
-      "description": "Event announcement; product prices are not included in this record.",
-      "id": "kohls-a1ca5089469f63de",
-      "url": "https://s204.q4cdn.com/271435555/files/doc_news/Now-Arriving-at-The-North-Kohls-November-Holiday-Savings-Events-2026.pdf",
-      "sale_price": null,
-      "regular_price": null,
-      "cities": [
-        "all"
-      ],
-      "availability": "National announcement; check your local store",
-      "verified": true,
-      "verified_at": "2026-10-30",
-      "source_type": "retailer_announcement"
-    },
     {
       "retailer": "walmart",
       "title": "Cyber Monday event",
