@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:52:20+00:00",
+  "updated_at": "2026-12-03T18:08:52+00:00",
   "coverage": {
     "target": {
       "status": "0 announced promotions; 0 dated product offers; not exhaustive",
@@ -12,30 +12,10 @@
       "issues": []
     },
     "walmart": {
-      "status": "1 announced promotions; 0 dated product offers; not exhaustive",
+      "status": "0 announced promotions; 0 dated product offers; not exhaustive",
       "pages_checked": 0,
       "issues": []
     }
   },
-  "deals": [
-    {
-      "retailer": "walmart",
-      "title": "Cyber Monday event",
-      "category": "Storewide event",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-02",
-      "description": "Event announcement; individual product prices not included.",
-      "id": "walmart-9af4259e745ed41d",
-      "url": "https://corporate.walmart.com/askwalmart/when-are-walmarts-2026-black-friday-and-cyber-monday-deals",
-      "sale_price": null,
-      "regular_price": null,
-      "cities": [
-        "all"
-      ],
-      "availability": "National announcement; check your local store",
-      "verified": true,
-      "verified_at": null,
-      "source_type": "retailer_announcement"
-    }
-  ]
+  "deals": []
 }
